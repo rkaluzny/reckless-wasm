@@ -1,0 +1,11 @@
+# Generated WASM artifacts for this engine.
+# These are uploaded as GitHub Release assets, not committed to this repository.
+engine.js
+engine_bg.wasm
+engine.d.ts
+engine_bg.wasm.d.ts
+
+# Local build scratch files
+*.part
+*.tmp
+__pycache__/
